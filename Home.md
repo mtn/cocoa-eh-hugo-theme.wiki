@@ -11,3 +11,9 @@ Then, generate your site's files by running:
 ````
 hugo -t cocoa-eh
 ````
+
+## First step if beginning
+
+Go to the section [configuration](https://github.com/fuegowolf/cocoa-eh-hugo-theme/wiki/Configuration) to start with a good config to begin with.
+
+Check out the pages in the sidebar to see possibilities.
