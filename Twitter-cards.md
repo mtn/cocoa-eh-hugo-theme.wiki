@@ -13,3 +13,7 @@ If you don't specify a meta image, it will take the global parameter `social_ban
 ```
 social_banner = "img/banner.png"
 ```
+
+## Result
+
+Go check this tweet : [https://twitter.com/fuegowolf/status/830794858575040512](https://twitter.com/fuegowolf/status/830794858575040512) to see an example.
