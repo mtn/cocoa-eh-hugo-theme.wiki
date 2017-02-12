@@ -11,3 +11,21 @@ $ hugo new home.md
 ````
 
 If the blog section exists, it will display the last articles.
+
+## Configuration
+
+The latest posts section will display `latestpostcount` latest posts, the parameter can be changed in the `config.toml` file : 
+
+```
+latestpostcount = 5
+```
+
+## Best posts
+
+Just mark some articles with : 
+
+```
+best = true
+```
+
+and they will be displayed in the **Best posts** section.
