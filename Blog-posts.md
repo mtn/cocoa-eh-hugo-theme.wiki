@@ -7,3 +7,19 @@ If you want to add a blog section and a post, just type :
 ````
 $ hugo new blog/your-new-post.md
 ````
+
+### Header
+
+This is a example header for a blog article : 
+
+```
++++
+date = "2016-12-18"
+tags = ["tag1", "tag2"]
+title = "Example article"
+description = "Example description"
+meta_img = "./images/high/example.jpg"
++++
+```
+
+See [twitter cards](https://github.com/fuegowolf/cocoa-eh-hugo-theme/wiki/Twitter-cards) to understand the `meta_img` attribute.
