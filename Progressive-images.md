@@ -9,7 +9,7 @@ progressively = true
 And call images in markdown like usual : 
 
 ```
-![image](./images/image.jpg)
+![image](/images/image.jpg)
 ```
 
-This will call the `./images/low/image.jpg` image and the `./images/high/image.jpg`.
+This will call the `/images/low/image.jpg` image and the `/images/high/image.jpg`.
