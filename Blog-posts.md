@@ -19,7 +19,10 @@ tags = ["tag1", "tag2"]
 title = "Example article"
 description = "Example description"
 meta_img = "./images/example.jpg"
+author = "Test author"
 +++
 ```
+
+The majority of this attribute are optionals, you only need `date` and `title`.
 
 See [twitter cards](https://github.com/fuegowolf/cocoa-eh-hugo-theme/wiki/Twitter-cards) to understand the `meta_img` attribute.
