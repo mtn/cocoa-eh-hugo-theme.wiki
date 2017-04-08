@@ -34,6 +34,7 @@ email = "you@example.com"
 linkedin = "john-example-aa80ue8è"
 twitter = "example"
 social_banner = "img/banner.png"
+posts_navigation = true
 ```
 
 And replace the fields by yours.
