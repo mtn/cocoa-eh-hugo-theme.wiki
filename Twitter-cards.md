@@ -5,7 +5,7 @@ You can share your article on Twitter using the article link, and Twitter will s
 ```
 title = "Test title"
 description = "Test description"
-meta_img = "./images/test.jpg"
+meta_img = "/images/test.jpg"
 ```
 
 If you don't specify a meta image, it will take the global parameter `social_banner` in the `config.toml` :
