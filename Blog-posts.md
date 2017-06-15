@@ -19,10 +19,12 @@ tags = ["tag1", "tag2"]
 title = "Example article"
 description = "Example description"
 meta_img = "./images/example.jpg"
+hacker_news_id = "XXXXXXXX"
+lobsters_id = "XXXXXX"
 author = "Test author"
 +++
 ```
 
 The majority of this attribute are optionals, you only need `date` and `title`.
 
-See [twitter cards](https://github.com/fuegowolf/cocoa-eh-hugo-theme/wiki/Twitter-cards) to understand the `meta_img` attribute.
+See [twitter cards](https://github.com/fuegowolf/cocoa-eh-hugo-theme/wiki/Twitter-cards) to understand the `meta_img` attribute and [social links](https://github.com/fuegowolf/cocoa-eh-hugo-theme/wiki/Social-Links) for more information about linking to content shared to Hacker News and Lobsters.
