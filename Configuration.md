@@ -28,6 +28,7 @@ logofile = "img/logo.png"
 faviconfile = "img/logo.png"
 highlightjs = true
 progressively = true
+align_left = false
 lang = "en"
 github = "example"
 email = "you@example.com"
