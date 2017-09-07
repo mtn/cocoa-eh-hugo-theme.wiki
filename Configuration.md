@@ -36,6 +36,7 @@ linkedin = "john-example-aa80ue8è"
 twitter = "example"
 social_banner = "img/banner.png"
 posts_navigation = true
+small_banner_logo = false
 ```
 
 And replace the fields by yours.
