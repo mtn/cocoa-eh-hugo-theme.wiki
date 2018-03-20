@@ -42,3 +42,10 @@ small_banner_logo = false
 And replace the fields by yours.
 
 Note that if you already use cocoa but have updated to Hugo 0.18, you must lowercase every params of your existing `config.toml`. (like in the sample)
+
+## Logo
+
+The addition of a logo is one of the features that distinguishes cocoa-eh from the [original cocoa theme](https://github.com/nishanths/cocoa-hugo-theme). However, cocoa-eh can be used with or without a logo:
+- To not use a logo, set the `logofile` parameter to `""`
+- To use a logo, set the `logofile` parameter to the path to the logo file
+Note that this parameter is set below the delimiter `[params]` in the above example file.
