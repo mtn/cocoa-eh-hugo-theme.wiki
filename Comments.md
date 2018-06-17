@@ -7,10 +7,12 @@
 To activate it you just need to specify an `issoHost` in your configuration file.
 
 ```
+[params]
+...
 issoHost = "your-domain.org:1234"
 ```
 
-To see how you can install and configure it, please review https://posativ.org/isso/docs/.
+To see how you can install and configure it, please review [the docs](https://posativ.org/isso/docs/).
 
 ### Disqus
 
@@ -22,4 +24,18 @@ To activate it you just need to specify a `disqusShortname` (@fixme?) in your co
 disqusShortname = "XYW"
 ```
 
-More information also in Hugo's documentation: http://gohugo.io/extras/comments/#disqus-support
+More information is available in [Hugo's documentation](http://gohugo.io/extras/comments/#disqus-support).
+
+### Commento
+
+[Commento](https://gitlab.com/commento/) is an open source, privacy focused discussion comment platform that you can self-host (similar to Isso).
+
+To activate it you just need to specify an `commentoHost` in your configuration file.
+
+```
+[params]
+...
+commentoHost = "your-domain.org:1234"
+```
+
+To see how you can install and configure it, please review [the docs](https://docs.commento.io/).
