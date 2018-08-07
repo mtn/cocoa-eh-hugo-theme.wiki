@@ -18,9 +18,11 @@ To see how you can install and configure it, please review [the docs](https://po
 
 [Disqus](https://disqus.com) is an external comment system. It enables you to have comments on your static blog without the need to run additional software on your server.
 
-To activate it you just need to specify a `disqusShortname` (@fixme?) in your configuration file.
+To activate it you just need to specify a `disqusShortname` in your configuration file.
 
 ```
+[params]
+...
 disqusShortname = "XYW"
 ```
 
