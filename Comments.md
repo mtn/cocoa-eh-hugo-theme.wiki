@@ -21,12 +21,10 @@ To see how you can install and configure it, please review [the docs](https://po
 To activate it you just need to specify a `disqusShortname` in your configuration file.
 
 ```
-[params]
-...
 disqusShortname = "XYW"
 ```
 
-More information is available in [Hugo's documentation](http://gohugo.io/extras/comments/#disqus-support).
+Note that this isn't a parameter (under `param`), but a top level site variable. More information is available in [Hugo's documentation](http://gohugo.io/extras/comments/#disqus-support).
 
 ### Commento
 
