@@ -39,3 +39,16 @@ commentoHost = "your-domain.org:1234"
 ```
 
 To see how you can install and configure it, please review [the docs](https://docs.commento.io/).
+
+### Utterances
+
+[Utterances](https://github.com/utterance/utterances) is a Github-issues-backed comment system. To activate it, set the following parameters:
+
+```
+[params.utteranc]
+enable = true
+repo = "your/repository"
+issueTerm = "title"
+```
+
+`exampleSite` includes and example.
